@@ -1,8 +1,8 @@
-import express, { type Express } from 'express';
+import express, { type Express, type Request, type Response } from 'express';
 
 const app : Express = express();
 
-app.post('/api/index', (req, res) => {
+app.post('/api/index', (req: Request, res: Response) => {
     res.json({message: "hi"});
     console.log(req.body)
 });
