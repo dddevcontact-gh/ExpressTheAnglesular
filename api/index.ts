@@ -1,10 +1,12 @@
 import express, { type Express } from 'express';
 
 const app : Express = express();
+const inputElement = document.getElementById("ageInput");
+const value = inputElement.value;
 
 app.post('/api/index', (req, res) => {
-    res.json({message: 'hello everybody my name is markiplier'});
-    console.log("this should show up in vercel logs I think")
+    res.json({message: `age: ${value}`});
+    console.log(req.body)
 });
 
 export default app;
