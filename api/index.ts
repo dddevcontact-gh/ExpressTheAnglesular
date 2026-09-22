@@ -1,5 +1,5 @@
 import express, { type Express, type Request, type Response } from 'express'; // imports express, type for client, type for req and response
-import supabase from "./supabaseClient"; // imports the supabase client from the .ts file
+import supabase from "./supabaseClient.js"; // imports the supabase client from the .ts file
 import cors from 'cors';
 
 const app : Express = express(); // creates the express client
