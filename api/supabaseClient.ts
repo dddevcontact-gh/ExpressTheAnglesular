@@ -7,4 +7,6 @@ if (!SUPABASE_KEY || !SUPABASE_URL) {
     console.log("Missing environment variables - SUPABASE_URL, SUPABASE_KEY")
 }
 
-export const supabase : SupabaseClient = createClient(SUPABASE_URL, SUPABASE_KEY);
+const supabase : SupabaseClient = createClient(SUPABASE_URL, SUPABASE_KEY);
+
+export default supabase;
