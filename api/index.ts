@@ -19,6 +19,8 @@ app.get('/api/items', async (req: Request, res: Response) => {
 app.post('/api/items', async (req: Request, res: Response) => { // makes it so when a post request is sent to /api/items this function is ran, bind this to the submit button on index.html
     const {data, error} = await supabase.from('testing').insert(req.body).select(); // will insert whatever is sent with the request to the table
 
+    console.log(req.body)
+
     if (error) return res.status(500).json({error: error.message});
 
     res.status(201).json(data); // 201 for good post request
