@@ -6,19 +6,14 @@
     <base href="/" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" type="image/x-icon" href="favicon.ico" />
+    <link rel="stylesheet" href="../src/styles.css">
   </head>
   <body>
     <holy-six-seven-holy-aura></holy-six-seven-holy-aura>
   </body>
-  <form action="/api/mutate" method="post"> <!--keep this as /api/items its a custom express route-->
+  <form action="/api/index" method="post">
     <label for="age"> Age: </label>
     <input id="ageInput" type="number" name="age" />
-    <label for="name"> Name: </label>
-    <input id="nameInput" type="text" name="name" />
     <input type="submit" value="Submit" />
-  </form>
-
-  <form action="/api/items" method="post">
-    <input type="submit" value="POST Request">
   </form>
 </html>
