@@ -11,4 +11,12 @@ export const tseting = query({
         console.log(tasks)
         return tasks
         }
+});
+
+export const sendData = mutation({
+    args: {age: v.number()},
+    handler: async(ctx, args) => {
+        const insertedAge = await ctx.db.insert("Testing", {age: args.age});
+        return insertedAge;
+    }
 })

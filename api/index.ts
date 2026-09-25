@@ -15,5 +15,8 @@ app.post('/api/items', async (req: Request, res: Response) => {
     console.log(req.body)
 });
 
+app.post('/api/mutate', async (req: Request, res: Response) => {
+    CONVEX.mutation(api.bridge.sendData, {age: parseInt(req.body.age)});
+})
 
 export default app;
