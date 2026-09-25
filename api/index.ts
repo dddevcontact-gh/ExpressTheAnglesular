@@ -10,7 +10,7 @@ app.use(express.json()); // enables json parsing, this is middleware, runs befor
 app.use(cors());
 app.use(express.urlencoded({extended: true})) // probably enables url encoding
 
-app.get('/api/items', async (req: Request, res: Response) => {
+app.post('/api/items', async (req: Request, res: Response) => {
     CONVEX.query(api.bridge.tseting, {age: req.body.age});
 });
 
