@@ -22,7 +22,7 @@ app.post('/api/mutate', async (req: Request, res: Response) => {
     } catch(err) {
         console.error(err);
     }
-    res.write("response ended");
+    res.end("hi");
 })
 
 export default app;
