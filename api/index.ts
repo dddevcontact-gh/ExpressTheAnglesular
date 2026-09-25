@@ -12,7 +12,8 @@ app.use(express.urlencoded({extended: true})) // probably enables url encoding
 
 app.post('/api/items', async (req: Request, res: Response) => {
     CONVEX.query(api.bridge.tseting, {age: parseInt(req.body.age)});
-    console.log(req.body)
+    console.log(req.body);
+    res.write("response ended");
 });
 
 app.post('/api/mutate', async (req: Request, res: Response) => {
@@ -21,7 +22,7 @@ app.post('/api/mutate', async (req: Request, res: Response) => {
     } catch(err) {
         console.error(err);
     }
-    
+    res.write("response ended");
 })
 
 export default app;
