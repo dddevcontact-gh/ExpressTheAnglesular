@@ -22,7 +22,8 @@
     "tslib": "^2.3.0",
     "express": "^5.2.1",
     "@types/cors": "^2.8.19",
-    "cors": "^2.8.6"
+    "cors": "^2.8.6",
+    "convex": "^1.46.0"
   },
   "devDependencies": {
     "@angular/build": "^21.2.24",
