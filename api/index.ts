@@ -12,6 +12,7 @@ app.use(express.urlencoded({extended: true})) // probably enables url encoding
 
 app.post('/api/items', async (req: Request, res: Response) => {
     CONVEX.query(api.bridge.tseting, {age: parseInt(req.body.age)});
+    console.log(req.body)
 });
 
 
