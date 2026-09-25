@@ -11,15 +11,15 @@ app.use(cors());
 app.use(express.urlencoded({extended: true})) // probably enables url encoding
 
 app.post('/api/items', async (req: Request, res: Response) => {
-    CONVEX.query(api.bridge.tseting, {age: parseInt(req.body.age)});
+    await CONVEX.query(api.bridge.tseting, {age: parseInt(req.body.age)});
     console.log(req.body);
     res.end("response ended");
 });
 
 app.post('/api/mutate', async (req: Request, res: Response) => {
     try {
-        CONVEX.mutation(api.bridge.sendData, {age: parseInt(req.body.age)});
-        console.log(CONVEX.query(api.bridge.tseting, {age: parseInt(req.body.age)}));
+        await CONVEX.mutation(api.bridge.sendData, {age: parseInt(req.body.age)});
+        console.log(await CONVEX.query(api.bridge.tseting, {age: parseInt(req.body.age)}));
     } catch(err) {
         console.error(err);
     }
