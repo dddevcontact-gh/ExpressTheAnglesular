@@ -1,0 +1,65 @@
+:root {
+    --color-gray: #BEC5AD;
+    --color-sage: #B5BD89;
+    --color-sage-darker: #a3aa7cfd;
+    --color-violet: #33032F;
+    --color-forest: #293F14;
+    --color-khaki: #3b3923;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    /* For formatting with 100% later */
+    width: 100vw;
+    margin: 0px;
+    /* Prevents issues with not fitting into side*/
+    padding: 0px;
+}
+
+#container {
+    display: flex;
+    height: 100%;
+    width: 100%;
+    flex-wrap: wrap;
+    /* One on top, rest at bottom */
+    justify-content: space-between;
+    /* One middle, rest at direct sides*/
+}
+
+.section {
+    height: 80%;
+    width: 33.33333333%;
+    /* Temp, will probably make smaller with borders if possible (or resize individually)*/
+    background-color: var(--color-sage);
+    border-radius: 1px;
+}
+
+#top {
+    height: 20%;
+    width: 100%;
+    border: 1.5px dotted black;
+    background-color: var(--color-sage-darker);
+}
+
+#chatSection {
+    display: flex;
+    flex-wrap: wrap;
+    align-content: start;
+    background-color: var(--color-sage-darker);
+}
+
+.message {
+    min-height: 8%;
+    max-height: 20%;
+    /* Will need to implement a see more button (with popup) or scrolling */
+    width: 100%;
+    background-color: var(--color-forest);
+    padding: 0px 0px 0px 5%;
+    background-color: var(--color-sage-darker);
+    border: 1px dotted black;
+    overflow: hidden;
+}
