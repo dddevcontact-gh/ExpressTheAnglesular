@@ -23,7 +23,8 @@
     "express": "^5.2.1",
     "@types/cors": "^2.8.19",
     "cors": "^2.8.6",
-    "convex": "^1.46.0"
+    "convex": "^1.46.0",
+    "cookie-parser": "^1.4.7"
   },
   "devDependencies": {
     "@angular/build": "^21.2.24",
