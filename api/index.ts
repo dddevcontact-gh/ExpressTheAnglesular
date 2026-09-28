@@ -26,4 +26,9 @@ app.post('/api/mutate', async (req: Request, res: Response) => {
     res.end("hi");
 })
 
+app.post('/api/set-cookie', (req: Request, res: Response) => {
+    res.cookie('username', req.body.name, {signed: true, httpOnly: true});
+    res.send('signed cookie sent');
+})
+
 export default app;
