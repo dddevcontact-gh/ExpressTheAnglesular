@@ -28,7 +28,7 @@ app.post('/api/mutate', async (req: Request, res: Response) => {
 })
 
 app.post('/api/set-cookie', (req: Request, res: Response) => {
-    res.cookie('username', req.body.name, {signed: true, secure: true});
+    res.cookie('username', req.body.name, {secure: true});
     res.send('signed cookie sent');
 })
 
