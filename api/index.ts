@@ -2,7 +2,7 @@ import express, { type Express, type Request, type Response } from 'express'; //
 import {CONVEX} from "./convexClient.js"; // imports the supabase client from the .ts file
 import cors from 'cors';
 import {api} from "../convex/_generated/api.js";
-import {cookieParser} from 'cookie-parser';
+import cookieParser from 'cookie-parser';
 
 const app : Express = express(); // creates the express client
 
