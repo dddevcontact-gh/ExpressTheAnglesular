@@ -2,13 +2,14 @@ import express, { type Express, type Request, type Response } from 'express'; //
 import {CONVEX} from "./convexClient.js"; // imports the supabase client from the .ts file
 import cors from 'cors';
 import {api} from "../convex/_generated/api.js";
-import {useQuery} from "convex/react";
+import {cookieParser} from 'cookie-parser';
 
 const app : Express = express(); // creates the express client
 
 app.use(express.json()); // enables json parsing, this is middleware, runs before it reaches the handler below
 app.use(cors());
 app.use(express.urlencoded({extended: true})) // probably enables url encoding
+app.use(cookieParser());
 
 app.post('/api/items', async (req: Request, res: Response) => {
     await CONVEX.query(api.bridge.tseting, {age: parseInt(req.body.age)});
