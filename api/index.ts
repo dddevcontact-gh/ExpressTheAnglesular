@@ -9,7 +9,7 @@ const app : Express = express(); // creates the express client
 app.use(express.json()); // enables json parsing, this is middleware, runs before it reaches the handler below
 app.use(cors());
 app.use(express.urlencoded({extended: true})) // probably enables url encoding
-app.use(cookieParser());
+app.use(cookieParser(process.env.COOKIE_SECRET_DONT_CHANGE));
 
 app.post('/api/items', async (req: Request, res: Response) => {
     await CONVEX.query(api.bridge.tseting, {age: parseInt(req.body.age)});
