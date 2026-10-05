@@ -5,6 +5,6 @@ import { Component, signal } from '@angular/core';
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
-export class App {
+export class sixSeven {
   protected readonly title = signal('ExpressTheAnglesular');
 }
