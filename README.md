@@ -13,7 +13,7 @@ Developer tools are blocked at school. Only works through live preview (NOT five
 
 Routing needs to be adjusted, both in backend and in angular. <- next task
 
-Plan:
+## Plan:
 
 - [ ] Fix + configure routing
 - [ ] Implement convex properly (at least getting to pull messages from DB for front end)
