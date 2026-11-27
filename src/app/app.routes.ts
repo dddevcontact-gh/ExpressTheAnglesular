@@ -7,7 +7,7 @@ export const routes: Routes = [
         component: sixSeven
     },
     {
-        path: 'tuff',
+        path: '**',
         component: sixSeven
-    }
+    },
 ];
