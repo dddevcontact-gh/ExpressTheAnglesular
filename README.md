@@ -9,7 +9,7 @@ Backend: :(
 Convex: :(
 
 > [!IMPORTANT]
-> Developer tools are blocked at school. While it can be hosted locally (see [starting docs](./start.md) ), there is still no way to view the HTML while angular is running. Unlucky :)
+> Developer tools are blocked at school. While it can be hosted locally (see [starting docs](./start.md)), there is still no way to view the HTML while angular is running. Unlucky :)
 
 ## Plan:
 
