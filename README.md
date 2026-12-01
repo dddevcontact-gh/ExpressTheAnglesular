@@ -8,10 +8,8 @@ Frontend: :(
 Backend: :(  
 Convex: :(
 
-Development notes:  
-Developer tools are blocked at school. Only works through live preview (NOT five server. Open a browser and you will face DOOM and DESPAIR).
-
-Routing needs to be adjusted, both in backend and in angular. <- next task
+> [!IMPORTANT]
+> Developer tools are blocked at school. While it can be hosted locally (see [starting docs](./start.md) ), there is still no way to view the HTML while angular is running. Unlucky :)
 
 ## Plan:
 
